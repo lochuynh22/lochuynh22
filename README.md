@@ -1,7 +1,7 @@
 <img width="100%" src="./orbit.svg" alt="Lộc Huỳnh · Huynh La Tien Loc · Java and JavaScript web developer">
 
 <p align="center">
-  <a href="#selected-work"><strong>Projects</strong></a>　 ·　 <a href="#toolkit">Toolkit</a>　 ·　 <a href="#github-activity">Activity</a>　 ·　 <a href="https://flowship-logistics-loc.vercel.app/">Live demo ↗</a>　 ·　 <a href="https://www.facebook.com/huynh.la.tien.loc/">Facebook ↗</a>
+  <a href="#selected-work"><strong>Projects</strong></a>　 ·　 <a href="#toolkit">Toolkit</a>　 ·　 <a href="https://github.com/lochuynh22?tab=repositories">Repositories</a>　 ·　 <a href="https://flowship-logistics-loc.vercel.app/">Live demo ↗</a>　 ·　 <a href="https://www.facebook.com/huynh.la.tien.loc/">Facebook ↗</a>
 </p>
 
 ## Xin chào, I’m Lộc.
@@ -45,15 +45,6 @@ Find a city or use GPS to check hourly weather and a five-day forecast on Androi
 
 ## Toolkit
 
-<table>
-<tr><td width="225"><strong>Languages</strong></td><td width="650"><img height="44" src="https://skillicons.dev/icons?i=java,js,ts,python,c,cpp" alt="Java, JavaScript, TypeScript, Python, C, C++"></td></tr>
-<tr><td><strong>Web &amp; mobile</strong></td><td><img height="44" src="https://skillicons.dev/icons?i=react,vite,html,css,androidstudio" alt="React, Vite, HTML, CSS, Android Studio"></td></tr>
-<tr><td><strong>Backend &amp; data</strong></td><td><img height="44" src="https://skillicons.dev/icons?i=spring,nodejs,postgres,sqlite" alt="Spring, Node.js, PostgreSQL, SQLite"></td></tr>
-<tr><td><strong>Development</strong></td><td><img height="44" src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel"></td></tr>
-</table>
+<img width="100%" src="./toolkit.svg" alt="Languages: Java, JavaScript, TypeScript, Python, C, C++ · Frontend: React, Redux, Tailwind, Ant Design, HTML5, CSS3 · Backend &amp; APIs: Spring, Node.js, Express, Hibernate, Swagger, Axios · Data &amp; mobile: PostgreSQL, MySQL, SQLite, Android, Android Studio, Gradle · DevOps: Docker, NGINX, GitHub Actions, Vercel, Git, GitHub · Tools &amp; testing: VS Code, npm, Vite, ESLint, Playwright, JUnit">
 
-## GitHub activity
-
-<img width="100%" src="./activity.svg" alt="2026 snapshot · 1,116 contributions across 136 active days · 59 public repositories · 7 primary languages">
-
-<p align="center"><a href="https://github.com/lochuynh22?tab=repositories"><strong>Browse all repositories ↗</strong></a></p>
+<a href="https://github.com/lochuynh22?tab=repositories"><img width="100%" src="./activity.svg" alt="Browse repositories ↗"></a>
