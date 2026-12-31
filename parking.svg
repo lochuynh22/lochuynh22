@@ -1,23 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="285" viewBox="0 0 1200 285">
-<defs>
-<clipPath id="frame"><rect width="1200" height="285" rx="22"/></clipPath>
-<linearGradient id="night" x2="0" y2="1">
- <stop stop-color="#020a25"/><stop offset=".45" stop-color="#0c389c"/>
- <stop offset=".82" stop-color="#1299fc"/><stop offset="1" stop-color="#91f4ff"/>
-</linearGradient>
-<radialGradient id="halo"><stop stop-color="#62edff" stop-opacity=".7"/><stop offset="1" stop-color="#2088ff" stop-opacity="0"/></radialGradient>
-<linearGradient id="panel"><stop stop-color="#08183b"/><stop offset="1" stop-color="#0c3278"/></linearGradient>
-<linearGradient id="text"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e0faff"/><stop offset="1" stop-color="#68ceff"/></linearGradient>
-<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#02091e" stop-opacity=".05"/><stop offset="1" stop-color="#030a22"/></linearGradient>
-<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f5fcff}.label{font-family:Consolas,monospace;letter-spacing:3px;fill:#72e8ff}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="542" viewBox="0 0 1200 542"><defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#e6f5ff"/><stop offset="1" stop-color="#96caff"/></linearGradient>
+<linearGradient id="aqua" x2=".2" y2="1"><stop stop-color="#a4ffff"/><stop offset=".5" stop-color="#45dfff"/><stop offset="1" stop-color="#3394ff"/></linearGradient>
+<linearGradient id="midnight" x2="1" y2=".2"><stop stop-color="#040f26"/><stop offset=".58" stop-color="#09245a"/><stop offset="1" stop-color="#0a53dc"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#5beaff" stop-opacity=".65"/><stop offset="1" stop-color="#142fff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#8dcfff" opacity=".13" fill="none"/></pattern>
 </defs>
-<g clip-path="url(#frame)"><rect x="0" y="0" width="1200" height="285" rx="0" fill="url(#panel)"/><text x="46" y="55" font-size="21" class="label">IN DESIGN   /   VERSION 2.0</text><text x="43" y="122" font-size="57" font-weight="700">SmartParkingHub</text><text x="46" y="174" font-size="28" >Truck parking reservations for drivers and lot owners.</text><text x="46" y="238" font-size="23" style="fill:#88dcff">Spring Boot    /    React    /    React Native</text><g transform="translate(980 138)">
-<circle r="197" fill="url(#halo)"/>
-<g transform="rotate(-28) skewX(24)" fill="#0e4498" stroke="#52ceff" stroke-width="2">
-<rect x="-118" y="-95" width="236" height="214" rx="18"/>
-<path d="M-118 -26H118M-118 52H118M-60 -95v69M0 -95v69M60 -95v69M-60 52v67M0 52v67M60 52v67"/>
-<path d="M-102 13H100" stroke-dasharray="14 10" stroke="white" stroke-width="4"/>
-<rect x="-52" y="59" width="43" height="54" rx="4" fill="#15c2ff"/>
-</g>
-<path d="M0 30Q-58 -32 -58 -60a58 58 0 1 1 116 0Q58 -32 0 30Z" fill="#0a75ff" stroke="#acf5ff" stroke-width="4"/>
-<text x="0" y="-38" font-size="66" font-weight="800" text-anchor="middle">P</text></g></g></svg>
+    <clipPath id="clip"><rect width="1200" height="542" rx="24"/></clipPath>
+    <g clip-path="url(#clip)"><rect width="1200" height="542" fill="url(#midnight)"/><g transform="translate(53.54 40) scale(0.63611 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#ice)"><path transform="translate(0)" d="M82 0 74 21H29L25 25V35L29 39H65L80 54V84L64 100H0L8 79H51L55 75V64L51 60H15L0 45V16L16 0Z"/><path transform="translate(91)" d="M0 0H77L69 21H25V40H67L60 60H25V79H77L69 100H0Z"/><path transform="translate(182)" d="M0 0H26V77H75L66 100H0Z"/><path transform="translate(266)" d="M0 0H77L69 21H25V40H67L60 60H25V79H77L69 100H0Z"/><path transform="translate(357)" d="M80 0 72 22H29L25 26V74L29 78H80L72 100H17L0 83V17L17 0Z"/><path transform="translate(448)" d="M0 0H86L78 22H54V100H28V22H0Z"/><path transform="translate(543)" d="M0 0H77L69 21H25V40H67L60 60H25V79H77L69 100H0Z"/><path transform="translate(634)" d="M0 0H59L80 21V79L59 100H0ZM25 22V78H48L55 71V29L48 22Z"/></g><g transform="translate(542.42 40) scale(0.62802 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#aqua)"><path transform="translate(0)" d="M0 0H25L34 62 49 12H69L84 62 93 0H118L99 100H74L59 53 44 100H19Z"/><path transform="translate(127)" d="M18 0H66L84 18V82L66 100H18L0 82V18ZM30 22 25 27V73L30 78H54L59 73V27L54 22Z"/><path transform="translate(220)" d="M0 0H65L80 15V49L65 64H60L85 100H56L33 65H25V100H0ZM25 21V44H51L55 40V25L51 21Z"/><path transform="translate(314)" d="M0 0H25V41L54 0H84L47 49 85 100H54L25 60V100H0Z"/></g><path d="M827 72H1098l33 -32h69" fill="none" stroke="#4fcfff" stroke-width="3"/><circle cx="827" cy="72" r="7" fill="#6cfaff"/><path fill="#05132d" d="M0 138H1200V544H0Z"/><path d="M0 138H1200" stroke="#3687d0"/>
+<circle cx="998" cy="336" r="300" fill="url(#glow)"/><path fill="url(#grid)" d="M820 139H1200V544H820Z"/>
+<g transform="translate(995 361)">
+<g transform="rotate(-29) skewX(22)" stroke="#74dcff" stroke-width="3" fill="#113476">
+<rect x="-122" y="-95" width="244" height="202" rx="12"/>
+<path d="M-122 -29H122M-122 41H122M-61 -95v66M0 -95v66M61 -95v66M-61 41v66M0 41v66M61 41v66"/>
+<path d="M-110 6H110" stroke-dasharray="16 10" stroke="white"/>
+<rect x="-54" y="49" width="47" height="51" rx="5" fill="#18cfff"/></g>
+<path d="M0 25Q-66 -43 -66 -78a66 66 0 1 1 132 0Q66 -43 0 25Z" fill="#1463f9" stroke="#a1faff" stroke-width="5"/>
+</g><g transform="translate(976.35 255) scale(0.55670 0.58) skewX(-8)" fill-rule="evenodd" fill="url(#ice)"><path transform="translate(0)" d="M0 0H64L80 16V51L64 67H25V100H0ZM25 21V46H51L55 42V25L51 21Z"/></g><text x="48" y="194" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="23" fill="#67daff">VERSION 2.0    /    IN DESIGN</text><g transform="translate(50.31 222) scale(0.55372 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#ice)"><path transform="translate(0)" d="M82 0 74 21H29L25 25V35L29 39H65L80 54V84L64 100H0L8 79H51L55 75V64L51 60H15L0 45V16L16 0Z"/><path transform="translate(91)" d="M0 100V0H30L50 46 70 0H100V100H76V42L57 83H43L24 42V100Z"/><path transform="translate(200)" d="M0 100 27 0H63L90 100H64L59 79H30L25 100ZM35 58H54L45 21Z"/><path transform="translate(299)" d="M0 0H65L80 15V49L65 64H60L85 100H56L33 65H25V100H0ZM25 21V44H51L55 40V25L51 21Z"/><path transform="translate(393)" d="M0 0H86L78 22H54V100H28V22H0Z"/><path transform="translate(488)" d="M0 0H64L80 16V51L64 67H25V100H0ZM25 21V46H51L55 42V25L51 21Z"/><path transform="translate(579)" d="M0 100 27 0H63L90 100H64L59 79H30L25 100ZM35 58H54L45 21Z"/><path transform="translate(678)" d="M0 0H65L80 15V49L65 64H60L85 100H56L33 65H25V100H0ZM25 21V44H51L55 40V25L51 21Z"/><path transform="translate(772)" d="M0 0H25V41L54 0H84L47 49 85 100H54L25 60V100H0Z"/><path transform="translate(866)" d="M0 0H26V100H0Z"/><path transform="translate(901)" d="M0 100V0H24L58 56V0H82V100H58L24 44V100Z"/><path transform="translate(992)" d="M82 0 74 21H30L25 26V74L30 79H57V60H40L46 41H81V100H17L0 83V17L17 0Z"/></g><g transform="translate(659.28 222) scale(0.55197 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#aqua)"><path transform="translate(0)" d="M0 0H25V39H56V0H81V100H56V61H25V100H0Z"/><path transform="translate(91)" d="M0 0H25V73L30 78H52L57 73V0H82V83L65 100H17L0 83Z"/><path transform="translate(182)" d="M0 0H64L78 14V40L68 50 80 60V85L65 100H0ZM25 20V40H53V20ZM25 59V80H55V59Z"/></g><text x="48" y="337" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="28" fill="#e1efff">Truck parking reservations for drivers and lot owners.</text><text x="48" y="393" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="27" fill="#63eaff">AI concept</text><text x="48" y="429" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="26" fill="#e1efff">Rank spaces by truck size, detour and expected availability.</text><text x="48" y="499" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="25" fill="#8bc9ff">Spring Boot   /   React   /   React Native</text></g></svg>

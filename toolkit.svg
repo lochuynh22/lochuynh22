@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="858" viewBox="0 0 1200 858">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="998" viewBox="0 0 1200 998">
 <defs>
 <linearGradient id="surface" x2="1" y2=".3"><stop stop-color="#0c2655"/><stop offset=".32" stop-color="#091932"/><stop offset="1" stop-color="#07152d"/></linearGradient>
 <clipPath id="edge"><rect width="1200" height="858" rx="24"/></clipPath>
 <style>text{font-family:Segoe UI,Arial,sans-serif}@media(prefers-reduced-motion:reduce){.train{display:none}}</style></defs>
-<g clip-path="url(#edge)"><!-- Devicon v2.17.0 https://github.com/devicons/devicon
+<defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#e6f5ff"/><stop offset="1" stop-color="#96caff"/></linearGradient>
+<linearGradient id="aqua" x2=".2" y2="1"><stop stop-color="#a4ffff"/><stop offset=".5" stop-color="#45dfff"/><stop offset="1" stop-color="#3394ff"/></linearGradient>
+<linearGradient id="midnight" x2="1" y2=".2"><stop stop-color="#040f26"/><stop offset=".58" stop-color="#09245a"/><stop offset="1" stop-color="#0a53dc"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#5beaff" stop-opacity=".65"/><stop offset="1" stop-color="#142fff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#8dcfff" opacity=".13" fill="none"/></pattern>
+</defs><rect width="1200" height="160" rx="24" fill="url(#midnight)"/><g transform="translate(54.51 42) scale(0.70081 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#ice)"><path transform="translate(0)" d="M0 0H86L78 22H54V100H28V22H0Z"/><path transform="translate(95)" d="M18 0H66L84 18V82L66 100H18L0 82V18ZM30 22 25 27V73L30 78H54L59 73V27L54 22Z"/><path transform="translate(188)" d="M18 0H66L84 18V82L66 100H18L0 82V18ZM30 22 25 27V73L30 78H54L59 73V27L54 22Z"/><path transform="translate(281)" d="M0 0H26V77H75L66 100H0Z"/></g><g transform="translate(319.46 42) scale(0.63043 0.6) skewX(-8)" fill-rule="evenodd" fill="url(#aqua)"><path transform="translate(0)" d="M0 0H25V41L54 0H84L47 49 85 100H54L25 60V100H0Z"/><path transform="translate(94)" d="M0 0H26V100H0Z"/><path transform="translate(129)" d="M0 0H86L78 22H54V100H28V22H0Z"/></g><g transform="translate(1090 40) scale(0.8) skewX(-11)">
+    <path fill="#e9faff" d="M0 0H19V58H58L48 76H0Z"/>
+    <path fill="#41deff" d="M28 0H47V28H68V0H87V76H68V46H28Z"/></g><g transform="translate(0 140)" clip-path="url(#edge)"><!-- Devicon v2.17.0 https://github.com/devicons/devicon
 The MIT License (MIT)
 
 Copyright (c) 2015 konpa
