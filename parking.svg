@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="285" viewBox="0 0 1200 285">
+<defs>
+<clipPath id="frame"><rect width="1200" height="285" rx="22"/></clipPath>
+<linearGradient id="night" x2="0" y2="1">
+ <stop stop-color="#020a25"/><stop offset=".45" stop-color="#0c389c"/>
+ <stop offset=".82" stop-color="#1299fc"/><stop offset="1" stop-color="#91f4ff"/>
+</linearGradient>
+<radialGradient id="halo"><stop stop-color="#62edff" stop-opacity=".7"/><stop offset="1" stop-color="#2088ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="panel"><stop stop-color="#08183b"/><stop offset="1" stop-color="#0c3278"/></linearGradient>
+<linearGradient id="text"><stop stop-color="#fff"/><stop offset=".52" stop-color="#e0faff"/><stop offset="1" stop-color="#68ceff"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#02091e" stop-opacity=".05"/><stop offset="1" stop-color="#030a22"/></linearGradient>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f5fcff}.label{font-family:Consolas,monospace;letter-spacing:3px;fill:#72e8ff}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+</defs>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="1200" height="285" rx="0" fill="url(#panel)"/><text x="46" y="55" font-size="21" class="label">IN DESIGN   /   VERSION 2.0</text><text x="43" y="122" font-size="57" font-weight="700">SmartParkingHub</text><text x="46" y="174" font-size="28" >Truck parking reservations for drivers and lot owners.</text><text x="46" y="238" font-size="23" style="fill:#88dcff">Spring Boot    /    React    /    React Native</text><g transform="translate(980 138)">
+<circle r="197" fill="url(#halo)"/>
+<g transform="rotate(-28) skewX(24)" fill="#0e4498" stroke="#52ceff" stroke-width="2">
+<rect x="-118" y="-95" width="236" height="214" rx="18"/>
+<path d="M-118 -26H118M-118 52H118M-60 -95v69M0 -95v69M60 -95v69M-60 52v67M0 52v67M60 52v67"/>
+<path d="M-102 13H100" stroke-dasharray="14 10" stroke="white" stroke-width="4"/>
+<rect x="-52" y="59" width="43" height="54" rx="4" fill="#15c2ff"/>
+</g>
+<path d="M0 30Q-58 -32 -58 -60a58 58 0 1 1 116 0Q58 -32 0 30Z" fill="#0a75ff" stroke="#acf5ff" stroke-width="4"/>
+<text x="0" y="-38" font-size="66" font-weight="800" text-anchor="middle">P</text></g></g></svg>
